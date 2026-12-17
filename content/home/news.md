@@ -8,6 +8,7 @@ subtitle: null
 design:
   columns: "2"
 ---
+* **<font color="blue">\[Paper]</font>** 12/2026: Four papers were accepted by [ICLR 2027](https://iclr.cc/). Congratulations to Xinbo and Yuhang!
 * **<font color="red">\[Award]</font>** 10/2026: Received the Outstanding Research Achievement Award from the School of Computing at Binghamton University (2025-26).
 * **<font color="blue">\[Paper]</font>** 09/2026: Two papers were accepted by [NeurIPS 2026](https://neurips.cc/).
 * **<font color="blue">\[Paper]</font>** 08/2026: One paper was accepted by [ICDM 2026](https://icdm2026.neu.edu.cn/). Congratulations to Yuhang and Xinbo!
